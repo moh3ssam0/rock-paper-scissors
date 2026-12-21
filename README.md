@@ -1,2 +1,2 @@
 # rock-paper-scissors
-The Odin Project javascript basics project
+The Odin Project javascript basics first project
